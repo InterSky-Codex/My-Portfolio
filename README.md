@@ -1,95 +1,180 @@
 # My Portfolio — Diarra Alifa Pratama
 
-Portfolio web statis satu halaman yang memperkenalkan profil, pengalaman, proyek, dan repositori GitHub secara ringkas dan modern.
+Personal portfolio website for **Diarra Alifa Pratama**, a Junior Web Developer and IT Support Specialist based in Bandung, Indonesia.
 
-Dibangun dengan HTML, CSS, dan JavaScript vanilla, menggunakan Bootstrap 5 untuk tata letak responsif, serta GitHub Pages untuk hosting gratis.
+The portfolio presents professional experience, selected projects, technical skills, and public GitHub repositories in a responsive single-page interface.
 
-## 🌟 Ringkasan
+🌐 **Live Portfolio:** https://intersky-codex.github.io/My-Portfolio/
 
-- Halaman landing portfolio satu halaman yang ramah mobile dan desktop
-- Navigasi atas plus sidebar route line untuk pengalaman scroll yang interaktif
-- Data repositori GitHub ditarik otomatis dari GitHub API
-- Sidebar route line otomatis bersembunyi setelah 5 detik untuk tampilan lebih bersih
-- Animasi sederhana dengan `IntersectionObserver`, transisi, dan skeleton loader
+## Overview
 
-## ✨ Fitur Utama
+This project is a lightweight static portfolio built without a frontend framework. The design combines a minimalist visual system with a route-line navigation concept to make the portfolio structured and easy to explore.
 
-- Sticky navbar dengan navigasi internal ke setiap section
-- Sidebar route line desktop yang menyorot section aktif
-- Auto-hide sidebar setelah 5 detik untuk tampilan yang lebih rapi
-- Hero section profil personal dengan ilustrasi SVG custom
-- Bagian About, Projects, Repositories, dan Contact
-- Pengambilan data repo GitHub secara otomatis dengan fallback error handling
-- Responsif penuh dan mendukung preferensi `prefers-reduced-motion`
+The page is organized into seven sections:
 
-## 🧩 Teknologi
+1. **Home** — introduction and professional focus
+2. **About** — background and technical focus
+3. **Experience** — IT Support internship experience
+4. **Projects** — selected applications and systems
+5. **Skills** — development, backend, IT support, and tools
+6. **GitHub** — dynamically loaded public repositories
+7. **Contact** — professional contact and social links
 
-- HTML5
-- CSS3 (custom properties, responsive layout)
-- JavaScript (ES6+, Fetch API)
-- Bootstrap 5 (via CDN)
-- Bootstrap Icons (via CDN)
-- Google Fonts: Space Grotesk, Inter, JetBrains Mono
-- GitHub REST API
+## Features
 
-## 📁 Struktur Repository
+- Responsive single-page portfolio
+- Bootstrap 5.3 responsive layout
+- Custom minimalist visual design
+- Desktop route-line navigation with active section tracking
+- Responsive mobile navigation
+- Route-line auto-hide behavior
+- Smooth internal navigation
+- Scroll reveal animations
+- `prefers-reduced-motion` support
+- Back-to-top button
+- Custom SVG hero illustration
+- GitHub REST API integration
+- Repository loading skeletons
+- GitHub API error handling with retry support
+- Repository sorting by latest update
+- Repository language, star, and update information
+- Safe validation for external GitHub repository links
 
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Page structure and semantic content |
+| CSS3 | Custom visual design, responsive styling, and animations |
+| JavaScript | Interactive behavior and GitHub API integration |
+| Bootstrap 5.3 | Responsive layout and UI utilities |
+| Bootstrap Icons | Interface icons |
+| GitHub REST API | Dynamic public repository data |
+| Google Fonts | Space Grotesk, Inter, and JetBrains Mono |
+| GitHub Pages | Static website hosting |
+
+## Repository Structure
+
+```text
+My-Portfolio/
+├── index.html     # Main portfolio page and content
+├── style.css      # Custom design system and responsive styles
+├── script.js      # Interactions and GitHub API integration
+└── README.md      # Project documentation
 ```
-.
-├── index.html    # Struktur halaman utama dan konten portfolio
-├── style.css     # Styling custom untuk tampilan dan animasi
-├── script.js     # Logika interaktif, fetch GitHub API, auto-hide sidebar
-└── README.md     # Dokumentasi proyek
+
+## GitHub Repository Integration
+
+The GitHub section retrieves public repositories directly from the GitHub REST API.
+
+The username is configured in `script.js`:
+
+```javascript
+const GITHUB_USERNAME = "InterSky-Codex";
 ```
 
-## ✅ Pengaturan yang Perlu Diperbarui
+Repositories are:
 
-1. **Username GitHub**
-   - Buka `script.js`
-   - Ubah nilai `GITHUB_USERNAME` menjadi `InterSky-Codex`
+- fetched from the GitHub API
+- filtered to exclude forks
+- sorted by latest push/update date
+- displayed with repository name, description, language, stars, and update date
+- linked directly to their GitHub repository
 
-2. **Link kontak**
-   - Di `index.html`, sesuaikan tautan email dan tautan media sosial di bagian Contact
+The portfolio does not require a GitHub personal access token because it only reads public repository information.
 
-3. **Detail proyek**
-   - Perbarui teks dan tombol pada bagian Projects agar sesuai dengan proyek nyata kamu
+## Run Locally
 
-## 🚀 Menjalankan di Lokal
+The project is a static website and does not require a backend or database.
 
-Website bisa dijalankan langsung tanpa server, tapi untuk pengalaman terbaik gunakan server lokal:
+You can open `index.html` directly in a browser, or use a local development server.
+
+### Python
 
 ```bash
-cd c:\laragon\www\portfolio-diarra
 python -m http.server 8000
 ```
 
-Lalu buka:
+Then open:
 
 ```text
 http://localhost:8000
 ```
 
-## 🌐 Deploy ke GitHub Pages
+### Laragon
 
-1. Pastikan semua perubahan sudah di-push ke branch `main`
-2. Buka repo GitHub: `https://github.com/InterSky-Codex/My-Portfolio`
-3. Pergi ke `Settings → Pages`
-4. Pilih source:
-   - Branch: `main`
-   - Folder: `/ (root)`
-5. Klik `Save`
+If using Laragon, place the project inside the web root and access it through the configured local host.
 
-Setelah beberapa menit, GitHub Pages akan menerbitkan situs di:
+## Deployment
 
-```text
+This portfolio is deployed using GitHub Pages.
+
+Typical deployment flow:
+
+1. Push changes to the `main` branch.
+2. Open the repository's **Settings → Pages**.
+3. Select the `main` branch as the deployment source.
+4. Use the repository root (`/`) as the publishing folder.
+5. Save the configuration and wait for GitHub Pages to publish the latest version.
+
+### Live Site
+
 https://intersky-codex.github.io/My-Portfolio/
+
+## Customization
+
+To adapt this portfolio for another profile:
+
+### Personal information
+
+Edit the profile content in `index.html`, including name, professional title, location, experience, projects, skills, contact information, and social links.
+
+### GitHub account
+
+Update `GITHUB_USERNAME` in `script.js`:
+
+```javascript
+const GITHUB_USERNAME = "InterSky-Codex";
 ```
 
-## 📌 Catatan
+### Visual design
 
-- Pastikan `index.html` berada di root repository.
-- Jika ingin pakai custom domain, tambahkan file `CNAME` dengan nama domain kamu.
+Most visual styling is centralized in `style.css`. The main CSS variables are defined near the top of the file:
 
-## 📄 Lisensi
+```css
+:root {
+  --color-bg: #F5F5F3;
+  --color-ink: #16171A;
+  --color-steel: #5B5E63;
+  --color-line: #D9D9D4;
+  --color-signal: #FFCC00;
+}
+```
 
-Lisensi bebas. Gunakan, pelajari, dan modifikasi sesuai kebutuhan portfolio kamu.
+This makes it possible to adjust the visual theme without rewriting the entire stylesheet.
+
+## Design Direction
+
+The visual identity uses an **urban minimalist / wayfinding** concept:
+
+- neutral background and typography
+- thin structural lines
+- numbered navigation
+- signal-yellow accent
+- monospace labels for technical information
+- card-based content blocks
+- restrained motion and transitions
+
+The goal is to keep the interface professional while still reflecting a technical/developer identity.
+
+## Browser Compatibility
+
+The portfolio relies on modern browser APIs and CSS features including Fetch API, IntersectionObserver, CSS custom properties, `backdrop-filter`, and `prefers-reduced-motion`.
+
+A modern version of Chrome, Edge, Firefox, or Safari is recommended.
+
+## License
+
+This repository contains a personal portfolio. The source code can be studied and adapted for personal or educational use.
+
+If you reuse substantial parts of the design or content, please replace the personal information, project information, and branding with your own.
