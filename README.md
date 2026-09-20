@@ -2,58 +2,116 @@
 
 Personal portfolio website for **Diarra Alifa Pratama**, a Junior Web Developer and IT Support Specialist based in Bandung, Indonesia.
 
-The portfolio presents professional experience, selected projects, technical skills, and public GitHub repositories in a responsive single-page interface.
+The portfolio highlights professional experience, selected projects, technical skills, and public GitHub repositories through a responsive single-page interface.
 
-🌐 **Live Portfolio:** https://intersky-codex.github.io/My-Portfolio/
+**Live Portfolio:** https://intersky-codex.github.io/My-Portfolio/
 
-## Overview
+---
 
-This project is a lightweight static portfolio built without a frontend framework. The design combines a minimalist visual system with a route-line navigation concept to make the portfolio structured and easy to explore.
+## About
 
-The page is organized into seven sections:
+This portfolio is designed as a personal professional profile rather than a framework-based web application.
 
-1. **Home** — introduction and professional focus
-2. **About** — background and technical focus
-3. **Experience** — IT Support internship experience
-4. **Projects** — selected applications and systems
-5. **Skills** — development, backend, IT support, and tools
-6. **GitHub** — dynamically loaded public repositories
-7. **Contact** — professional contact and social links
+The current version focuses on two complementary areas:
+- **Web Development** — PHP, Laravel, JavaScript, MySQL, REST API, MVC, and Bootstrap
+- **IT Support** — Windows, hardware/software troubleshooting, basic networking, maintenance, and end-user support
+
+The interface uses an urban-minimalist / wayfinding visual concept with numbered sections, route-line navigation, technical labels, and a signal-yellow accent.
+
+## Sections
+
+| # | Section | Purpose |
+|---|---|---|
+| 01 | **Home** | Introduction, professional positioning, and current focus |
+| 02 | **About** | Background, technical interests, and core capabilities |
+| 03 | **Experience** | IT Support internship experience |
+| 04 | **Projects** | Selected applications and systems |
+| 05 | **Skills** | Development, backend, IT support, and development tools |
+| 06 | **GitHub** | Public repositories loaded dynamically from GitHub |
+| 07 | **Contact** | Professional contact and social links |
+
+## Featured Projects
+
+### SupportFlow
+Custom PHP MVC helpdesk and ticketing system.
+
+**Stack:** PHP, MySQL, PDO, MVC, Bootstrap
+
+The project focuses on practical helpdesk workflows including authentication, role-based access control, ticket management, comments, attachments, notifications, settings, and knowledge-base functionality.
+
+Repository: https://github.com/InterSky-Codex/SupportFlow
+
+### FreeGameHub
+Web application for discovering and tracking free game promotions.
+
+**Stack:** Laravel, Next.js, JavaScript, REST API
+
+Repository: https://github.com/InterSky-Codex/FreeGameHub
+
+### Rinjani Mart
+Full-stack e-commerce application.
+
+**Stack:** Node.js, Express, SQLite, JavaScript
+
+Repository: https://github.com/InterSky-Codex/Rinjani-Mart
+
+### SuaraSiswa
+School complaint and feedback application.
+
+**Stack:** Native PHP, MySQL, Bootstrap
+
+Repository: https://github.com/InterSky-Codex/pengaduanapp
+
+## Experience
+
+### PT Indocitarasa Prima Berjaya
+**IT Support Intern — Bandung**  
+NaN
+
+Supported day-to-day IT operations through device troubleshooting, software support, maintenance, and technical assistance for users.
+
+### HARRIS Hotel & Conventions Festival Citylink Bandung
+**IT Support Intern — Bandung**  
+NaN
+
+Responsibilities included Windows installation and configuration, hardware and software troubleshooting, basic network troubleshooting, preventive maintenance, and end-user support.
 
 ## Features
 
 - Responsive single-page portfolio
+- Seven-section navigation system
 - Bootstrap 5.3 responsive layout
-- Custom minimalist visual design
-- Desktop route-line navigation with active section tracking
-- Responsive mobile navigation
+- Custom CSS visual system
+- Desktop route-line navigation
+- Active section tracking
 - Route-line auto-hide behavior
+- Responsive mobile navigation
 - Smooth internal navigation
 - Scroll reveal animations
 - `prefers-reduced-motion` support
 - Back-to-top button
 - Custom SVG hero illustration
-- GitHub REST API integration
+- Dynamic GitHub repository integration
 - Repository loading skeletons
 - GitHub API error handling with retry support
-- Repository sorting by latest update
-- Repository language, star, and update information
-- Safe validation for external GitHub repository links
+- Repository filtering and sorting
+- Repository language, star count, and update information
+- Safe validation of external GitHub repository URLs
 
 ## Tech Stack
 
 | Technology | Purpose |
 |---|---|
-| HTML5 | Page structure and semantic content |
-| CSS3 | Custom visual design, responsive styling, and animations |
-| JavaScript | Interactive behavior and GitHub API integration |
-| Bootstrap 5.3 | Responsive layout and UI utilities |
+| HTML5 | Semantic page structure and content |
+| CSS3 | Visual design, responsive styling, and animations |
+| JavaScript | UI interactions and GitHub API integration |
+| Bootstrap 5.3 | Responsive layout and utility components |
 | Bootstrap Icons | Interface icons |
-| GitHub REST API | Dynamic public repository data |
+| GitHub REST API | Public repository data |
 | Google Fonts | Space Grotesk, Inter, and JetBrains Mono |
-| GitHub Pages | Static website hosting |
+| GitHub Pages | Static hosting |
 
-## Repository Structure
+## Project Structure
 
 ```text
 My-Portfolio/
@@ -63,83 +121,69 @@ My-Portfolio/
 └── README.md      # Project documentation
 ```
 
-## GitHub Repository Integration
+## GitHub Integration
 
-The GitHub section retrieves public repositories directly from the GitHub REST API.
+The GitHub section retrieves public repositories using the GitHub REST API.
 
-The username is configured in `script.js`:
+The account is configured in `script.js`:
 
 ```javascript
 const GITHUB_USERNAME = "InterSky-Codex";
 ```
 
-Repositories are:
+Repositories are fetched, filtered to exclude forks, sorted by latest push/update date, displayed with repository metadata, and linked directly to GitHub.
 
-- fetched from the GitHub API
-- filtered to exclude forks
-- sorted by latest push/update date
-- displayed with repository name, description, language, stars, and update date
-- linked directly to their GitHub repository
+No GitHub personal access token is required because the portfolio only reads public repository information.
 
-The portfolio does not require a GitHub personal access token because it only reads public repository information.
+If the GitHub API request fails, the interface displays an error state with a retry action.
 
 ## Run Locally
 
-The project is a static website and does not require a backend or database.
+This is a static website. No backend, database, package installation, or build process is required.
 
-You can open `index.html` directly in a browser, or use a local development server.
+### Option 1 — Open directly
+Open `index.html` in a modern web browser.
 
-### Python
+### Option 2 — Python local server
 
 ```bash
 python -m http.server 8000
 ```
 
-Then open:
+Then visit `http://localhost:8000`.
 
-```text
-http://localhost:8000
-```
-
-### Laragon
-
-If using Laragon, place the project inside the web root and access it through the configured local host.
+### Option 3 — Laragon
+Place the project inside the Laragon web root and access it through the configured local host.
 
 ## Deployment
 
-This portfolio is deployed using GitHub Pages.
+The website is deployed through **GitHub Pages**.
 
 Typical deployment flow:
-
 1. Push changes to the `main` branch.
-2. Open the repository's **Settings → Pages**.
+2. Open **Settings → Pages** in the repository.
 3. Select the `main` branch as the deployment source.
-4. Use the repository root (`/`) as the publishing folder.
-5. Save the configuration and wait for GitHub Pages to publish the latest version.
+4. Select the repository root as the publishing directory.
+5. Save the configuration and wait for GitHub Pages to publish the update.
 
-### Live Site
-
-https://intersky-codex.github.io/My-Portfolio/
+**Live site:** https://intersky-codex.github.io/My-Portfolio/
 
 ## Customization
 
-To adapt this portfolio for another profile:
-
 ### Personal information
+Most profile content is maintained in `index.html`.
 
-Edit the profile content in `index.html`, including name, professional title, location, experience, projects, skills, contact information, and social links.
+Update the name, professional title, location, experience, projects, skills, contact information, and social links as needed.
 
 ### GitHub account
-
-Update `GITHUB_USERNAME` in `script.js`:
+Change the username in `script.js`:
 
 ```javascript
 const GITHUB_USERNAME = "InterSky-Codex";
 ```
 
-### Visual design
-
-Most visual styling is centralized in `style.css`. The main CSS variables are defined near the top of the file:
+### Visual theme
+The main design tokens are defined at the top of `style.css`:
 
 ```css
 :root {
@@ -151,30 +195,33 @@ Most visual styling is centralized in `style.css`. The main CSS variables are de
 }
 ```
 
-This makes it possible to adjust the visual theme without rewriting the entire stylesheet.
+The visual theme can therefore be adjusted without rewriting the entire stylesheet.
 
 ## Design Direction
 
-The visual identity uses an **urban minimalist / wayfinding** concept:
+The portfolio follows an **urban minimalist / wayfinding** concept.
 
-- neutral background and typography
+Key visual principles:
+- neutral background
+- strong black typography
 - thin structural lines
 - numbered navigation
 - signal-yellow accent
-- monospace labels for technical information
-- card-based content blocks
-- restrained motion and transitions
+- monospace technical labels
+- clean content cards
+- restrained transitions and motion
+- responsive layouts for desktop and mobile
 
-The goal is to keep the interface professional while still reflecting a technical/developer identity.
+The design is intentionally technical and structured while remaining suitable for a professional job-search portfolio.
 
-## Browser Compatibility
+## Browser Support
 
-The portfolio relies on modern browser APIs and CSS features including Fetch API, IntersectionObserver, CSS custom properties, `backdrop-filter`, and `prefers-reduced-motion`.
+The portfolio uses modern browser features including Fetch API, IntersectionObserver, CSS custom properties, `backdrop-filter`, and `prefers-reduced-motion`.
 
-A modern version of Chrome, Edge, Firefox, or Safari is recommended.
+A current version of **Chrome, Edge, Firefox, or Safari** is recommended.
 
 ## License
 
-This repository contains a personal portfolio. The source code can be studied and adapted for personal or educational use.
+This repository is a personal portfolio.
 
-If you reuse substantial parts of the design or content, please replace the personal information, project information, and branding with your own.
+The source code may be studied and adapted for personal or educational purposes. If you reuse substantial parts of the project, replace the personal information, project content, branding, and assets with your own.
