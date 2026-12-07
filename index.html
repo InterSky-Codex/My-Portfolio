@@ -3,9 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diarra Alifa Pratama — Junior Web Developer & IT Support</title>
-  <meta name="description" content="Junior Web Developer & IT Support Specialist based in Bandung, Indonesia. Portfolio, projects, experience and GitHub repositories." />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316171A'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FFCC00'/%3E%3C/svg%3E" />
+  <title>Diarra Alifa Pratama — IT Support &amp; Junior Web Developer</title>
+  <meta name="description" content="Diarra Alifa Pratama — IT Support &amp; Junior Web Developer based in Bandung, Indonesia. Portfolio showcasing IT support experience, web development projects, and GitHub repositories." />
+  <meta name="theme-color" content="#101319" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Diarra Alifa Pratama — IT Support &amp; Junior Web Developer" />
+  <meta property="og:description" content="IT Support &amp; Junior Web Developer based in Bandung, Indonesia. Building practical web applications and maintaining reliable IT environments." />
+  <meta property="og:url" content="https://intersky-codex.github.io/My-Portfolio/" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23101319' stroke='%23303947' stroke-width='2'/%3E%3Crect x='7' y='9' width='6' height='14' rx='1.5' fill='%233B82F6'/%3E%3Ccircle cx='21' cy='16' r='4.5' fill='%2322D3EE'/%3E%3C/svg%3E" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -14,127 +23,505 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <nav class="route-line d-none d-lg-flex flex-column" aria-label="Section progress">
-    <a href="#home" class="route-stop" data-section="home"><span class="route-dot"></span><span class="route-label"><span class="route-num">01</span>Home</span></a>
-    <a href="#about" class="route-stop" data-section="about"><span class="route-dot"></span><span class="route-label"><span class="route-num">02</span>About</span></a>
-    <a href="#experience" class="route-stop" data-section="experience"><span class="route-dot"></span><span class="route-label"><span class="route-num">03</span>Experience</span></a>
-    <a href="#projects" class="route-stop" data-section="projects"><span class="route-dot"></span><span class="route-label"><span class="route-num">04</span>Projects</span></a>
-    <a href="#skills" class="route-stop" data-section="skills"><span class="route-dot"></span><span class="route-label"><span class="route-num">05</span>Skills</span></a>
-    <a href="#repositories" class="route-stop" data-section="repositories"><span class="route-dot"></span><span class="route-label"><span class="route-num">06</span>GitHub</span></a>
-    <a href="#contact" class="route-stop" data-section="contact"><span class="route-dot"></span><span class="route-label"><span class="route-num">07</span>Contact</span></a>
-  </nav>
-  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
-    <div class="container-fluid px-3 px-lg-5">
-      <a class="navbar-brand brand-mark" href="#home">DIARRA<span class="text-signal">.</span>DEV</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-      <div class="collapse navbar-collapse" id="navMenu">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2" id="mainNavList">
-          <li class="nav-item"><a class="nav-link" href="#home" data-section="home"><span class="nav-index">01</span>Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about" data-section="about"><span class="nav-index">02</span>About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#experience" data-section="experience"><span class="nav-index">03</span>Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects" data-section="projects"><span class="nav-index">04</span>Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#skills" data-section="skills"><span class="nav-index">05</span>Skills</a></li>
-          <li class="nav-item"><a class="nav-link" href="#repositories" data-section="repositories"><span class="nav-index">06</span>GitHub</a></li>
-          <li class="nav-item ms-lg-2"><a class="btn btn-signal btn-sm rounded-0 px-3" href="#contact">Say Hello</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-  <main>
-    <section id="home" class="hero-section">
-      <div class="container px-3 px-lg-5">
-        <div class="row align-items-center gy-5">
-          <div class="col-lg-7 reveal">
-            <div class="status-plate mb-4"><span class="status-dot" aria-hidden="true"></span>STATUS: OPEN TO OPPORTUNITIES</div>
-            <p class="hero-greeting mb-2">Hi, my name is</p>
-            <h1 class="hero-name mb-3">Diarra Alifa<br />Pratama</h1>
-            <p class="hero-desc mb-4">I'm a Junior Web Developer and IT Support Specialist based in Bandung, Indonesia — building practical web applications with PHP, Laravel, JavaScript and MySQL, backed by hands-on experience in troubleshooting, maintenance and end-user support.</p>
-            <div class="d-flex flex-wrap gap-2 mb-4"><a href="#projects" class="btn btn-signal rounded-0 px-4 py-2">View Projects</a><a href="#experience" class="btn btn-outline-ink rounded-0 px-4 py-2">View Experience</a></div>
-            <div class="d-flex flex-wrap gap-3 gap-lg-4 hero-tags"><div class="info-plate"><span class="info-label">Role</span>Junior Developer</div><div class="info-plate"><span class="info-label">Focus</span>PHP &amp; IT Support</div><div class="info-plate"><span class="info-label">Based in</span>Bandung, ID</div></div>
-          </div>
-          <div class="col-lg-5 reveal" data-reveal-delay="120">
-            <svg class="hero-graphic" viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract illustration of a city skyline grid with a location marker over Bandung">
-              <defs><pattern id="gridPattern" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#D9D9D4" stroke-width="1"/></pattern></defs>
-              <rect x="0" y="0" width="480" height="420" fill="url(#gridPattern)" />
-              <g stroke="#16171A" stroke-width="2" fill="none"><rect x="40" y="260" width="46" height="140"/><rect x="96" y="210" width="46" height="190"/><rect x="152" y="290" width="46" height="110"/><rect x="208" y="150" width="52" height="250" class="building-signature"/><rect x="270" y="240" width="46" height="160"/><rect x="326" y="200" width="46" height="200"/><rect x="382" y="270" width="46" height="130"/></g>
-              <g stroke="#6E7176" stroke-width="1.5"><line x1="40" y1="290" x2="86" y2="290"/><line x1="96" y1="250" x2="142" y2="250"/><line x1="270" y1="280" x2="316" y2="280"/><line x1="326" y1="240" x2="372" y2="240"/><line x1="382" y1="300" x2="428" y2="300"/></g>
-              <g class="map-pin"><circle cx="234" cy="120" r="34" fill="none" stroke="#FFCC00" stroke-width="2" class="pin-pulse"/><circle cx="234" cy="120" r="9" fill="#FFCC00" stroke="#16171A" stroke-width="2"/></g>
-              <text x="234" y="70" text-anchor="middle" class="pin-text">BANDUNG, ID</text>
-            </svg>
-          </div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav" aria-label="Primary navigation">
+      <div class="container">
+        <a class="navbar-brand brand-mark" href="#home">DIARRA<span class="text-accent">.</span>DEV</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1" id="mainNavList">
+            <li class="nav-item"><a class="nav-link" href="#about" data-section="about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#expertise" data-section="expertise">Expertise</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience" data-section="experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects" data-section="projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education" data-section="education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#repositories" data-section="repositories">GitHub</a></li>
+            <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+              <a class="btn btn-primary-custom btn-sm px-3 py-2" href="#contact">Contact Me</a>
+            </li>
+          </ul>
         </div>
       </div>
-    </section>
-    <section id="about" class="section-band">
-      <div class="container px-3 px-lg-5">
-        <div class="section-eyebrow reveal"><span class="eyebrow-num">02</span> About</div><h2 class="section-title mb-5 reveal">Who I am</h2>
-        <div class="row gy-5">
-          <div class="col-lg-6 reveal">
-            <p class="body-text mb-4">I'm focused on Web Development — designing and building clean, responsive interfaces, then connecting them to backend logic and databases that make them work. I enjoy working across the stack, from browser-side structure to PHP backend development.</p>
-            <p class="body-text mb-4">I also have hands-on IT Support experience, including device troubleshooting, software support, maintenance and end-user assistance. Outside of work, I enjoy learning about PC hardware and understanding how systems fit together.</p>
-            <div class="d-flex flex-wrap gap-2 mt-4"><span class="tech-tag">PHP</span><span class="tech-tag">Laravel</span><span class="tech-tag">JavaScript</span><span class="tech-tag">MySQL</span><span class="tech-tag">HTML5</span><span class="tech-tag">Bootstrap 5</span><span class="tech-tag">Git</span></div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7 reveal">
+            <div class="status-badge mb-4">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Open to Opportunities</span>
+            </div>
+            <p class="hero-role-label mb-2">IT Support &amp; Junior Web Developer</p>
+            <h1 class="hero-name mb-3">Diarra Alifa Pratama</h1>
+            <p class="hero-desc mb-4">
+              I build practical web applications and help maintain reliable IT environments through technical troubleshooting, application development, and continuous learning.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <a href="#projects" class="btn btn-primary-custom px-4 py-2">
+                View Projects <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+              <a href="#contact" class="btn btn-outline-custom px-4 py-2">
+                Contact Me
+              </a>
+            </div>
+            <div class="hero-meta-grid">
+              <div class="meta-item">
+                <span class="meta-label">Positioning</span>
+                <span class="meta-value">IT Support &amp; Web Dev</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Core Stack</span>
+                <span class="meta-value">PHP, MySQL, Windows</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Bandung, Indonesia</span>
+              </div>
+            </div>
           </div>
-          <div class="col-lg-6 reveal" data-reveal-delay="120">
-            <div class="internship-card">
-              <div class="internship-header"><span class="info-label">Core Focus</span><h3 class="internship-company mb-1">Web Development + IT Support</h3><p class="internship-role mb-0">Building software while understanding the systems and users behind it.</p></div>
-              <ol class="internship-timeline">
-                <li><span class="timeline-marker">01</span><div><p class="timeline-title mb-1">Backend Development</p><p class="timeline-desc mb-0">PHP, Laravel, MySQL, REST APIs, authentication and role-based access control.</p></div></li>
-                <li><span class="timeline-marker">02</span><div><p class="timeline-title mb-1">Application Development</p><p class="timeline-desc mb-0">CRUD workflows, database design, file handling and practical business applications.</p></div></li>
-                <li><span class="timeline-marker">03</span><div><p class="timeline-title mb-1">IT Support</p><p class="timeline-desc mb-0">Windows, hardware/software troubleshooting, basic networking and preventive maintenance.</p></div></li>
-                <li><span class="timeline-marker">04</span><div><p class="timeline-title mb-1">User Support</p><p class="timeline-desc mb-0">Technical assistance with a practical focus on resolving user and operational issues.</p></div></li>
-              </ol>
+
+          <div class="col-lg-5 reveal" data-reveal-delay="100">
+            <div class="terminal-card" aria-label="Technical profile summary">
+              <div class="terminal-header">
+                <div class="terminal-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="terminal-title">profile.json</span>
+              </div>
+              <div class="terminal-body">
+                <div class="terminal-row">
+                  <span class="term-key">name</span>
+                  <span class="term-val">"Diarra Alifa Pratama"</span>
+                </div>
+                <div class="terminal-row">
+                  <span class="term-key">role</span>
+                  <span class="term-val">"IT Support &amp; Junior Web Developer"</span>
+                </div>
+                <div class="terminal-row">
+                  <span class="term-key">location</span>
+                  <span class="term-val">"Bandung, Indonesia"</span>
+                </div>
+                <div class="terminal-row">
+                  <span class="term-key">it_support</span>
+                  <span class="term-val">["Windows", "Hardware", "Networking"]</span>
+                </div>
+                <div class="terminal-row">
+                  <span class="term-key">web_dev</span>
+                  <span class="term-val">["PHP", "MySQL", "JavaScript", "MVC"]</span>
+                </div>
+                <div class="terminal-row">
+                  <span class="term-key">status</span>
+                  <span class="term-val term-accent">"Open to Opportunities"</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- 2. ABOUT -->
+    <section id="about" class="section-band">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About</span>
+          <h2 class="section-title">Practical software &amp; reliable systems</h2>
+        </div>
+        <div class="row gy-4 align-items-stretch">
+          <div class="col-lg-6 reveal">
+            <div class="surface-card h-100">
+              <h3 class="card-heading mb-3">Background</h3>
+              <p class="body-text mb-3">
+                I am an IT Support practitioner and Junior Web Developer based in Bandung, Indonesia, with a vocational background in Software Engineering (SMK Rekayasa Perangkat Lunak).
+              </p>
+              <p class="body-text mb-3">
+                On the development side, I build database-driven web applications using PHP, MySQL, HTML5, CSS3, JavaScript, and Bootstrap—applying MVC architecture to keep code structured and maintainable.
+              </p>
+              <p class="body-text mb-0">
+                On the IT operations side, I have hands-on internship experience in hardware and software maintenance, Windows installation and troubleshooting, basic networking, and day-to-day end-user technical assistance.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal" data-reveal-delay="80">
+            <div class="surface-card h-100">
+              <h3 class="card-heading mb-3">Core Focus Areas</h3>
+              <ul class="focus-list">
+                <li>
+                  <span class="focus-index">01</span>
+                  <div>
+                    <p class="focus-title mb-1">Web Application Development</p>
+                    <p class="focus-desc mb-0">Building responsive interfaces and server-side workflows with PHP, JavaScript, and Bootstrap.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="focus-index">02</span>
+                  <div>
+                    <p class="focus-title mb-1">Database-Driven Applications</p>
+                    <p class="focus-desc mb-0">Designing MySQL schemas, CRUD operations, authentication, and role-based access control.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="focus-index">03</span>
+                  <div>
+                    <p class="focus-title mb-1">IT Troubleshooting &amp; Maintenance</p>
+                    <p class="focus-desc mb-0">Diagnosing Windows, hardware, software, and basic network issues with preventive upkeep.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="focus-index">04</span>
+                  <div>
+                    <p class="focus-title mb-1">End-User Technical Assistance</p>
+                    <p class="focus-desc mb-0">Supporting staff and users directly to resolve operational issues clearly and promptly.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EXPERTISE -->
+    <section id="expertise" class="section-band">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Expertise</span>
+          <h2 class="section-title">Technical capabilities</h2>
+        </div>
+        <div class="row gy-4">
+          <div class="col-lg-6 reveal">
+            <div class="surface-card h-100">
+              <div class="expertise-header">
+                <span class="expertise-icon" aria-hidden="true"><i class="bi bi-pc-display"></i></span>
+                <div>
+                  <span class="meta-label">Operations &amp; Support</span>
+                  <h3 class="card-heading mb-0">IT Support</h3>
+                </div>
+              </div>
+              <ul class="skill-list">
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Windows troubleshooting</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Hardware and software maintenance</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Basic networking</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> Windows installation and configuration</li>
+                <li><i class="bi bi-check2" aria-hidden="true"></i> End-user support</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal" data-reveal-delay="80">
+            <div class="surface-card h-100">
+              <div class="expertise-header">
+                <span class="expertise-icon" aria-hidden="true"><i class="bi bi-code-slash"></i></span>
+                <div>
+                  <span class="meta-label">Application Development</span>
+                  <h3 class="card-heading mb-0">Web Development</h3>
+                </div>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-badge">PHP</span>
+                <span class="tech-badge">MySQL</span>
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">Bootstrap</span>
+                <span class="tech-badge">MVC architecture</span>
+                <span class="tech-badge">REST API fundamentals</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 reveal" data-reveal-delay="120">
+            <div class="surface-card tools-strip">
+              <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+                <div>
+                  <span class="meta-label">Workflow &amp; Environment</span>
+                  <h3 class="card-heading mb-0">Tools</h3>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="tech-badge"><i class="bi bi-git me-1" aria-hidden="true"></i> Git &amp; GitHub</span>
+                  <span class="tech-badge"><i class="bi bi-terminal me-1" aria-hidden="true"></i> VS Code</span>
+                  <span class="tech-badge"><i class="bi bi-hdd-stack me-1" aria-hidden="true"></i> Laragon</span>
+                  <span class="tech-badge"><i class="bi bi-send me-1" aria-hidden="true"></i> Postman</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EXPERIENCE -->
     <section id="experience" class="section-band">
-      <div class="container px-3 px-lg-5">
-        <div class="section-eyebrow reveal"><span class="eyebrow-num">03</span> Experience</div><h2 class="section-title mb-5 reveal">Hands-on experience</h2>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Experience</span>
+          <h2 class="section-title">Hands-on experience</h2>
+        </div>
         <div class="row gy-4">
-          <div class="col-12 reveal"><div class="project-card h-100"><div class="project-card-top"><span class="project-index">01</span><span class="info-label">Jul 2026 – Sep 2026</span></div><h3 class="project-title">PT Indocitarasa Prima Berjaya</h3><p class="project-role mb-3">IT Support Intern · Bandung</p><p class="project-desc">Supported day-to-day IT operations through device troubleshooting, software support, maintenance and technical assistance for users.</p><div class="d-flex flex-wrap gap-2"><span class="tech-tag">IT Support</span><span class="tech-tag">Troubleshooting</span><span class="tech-tag">Windows</span><span class="tech-tag">Hardware</span></div></div></div>
-          <div class="col-12 reveal" data-reveal-delay="80"><div class="project-card h-100"><div class="project-card-top"><span class="project-index">02</span><span class="info-label">Aug 2025 – Dec 2025</span></div><h3 class="project-title">HARRIS Hotel &amp; Conventions Festival Citylink Bandung</h3><p class="project-role mb-3">IT Support Intern · Bandung</p><p class="project-desc">Performed Windows installation and configuration, hardware/software/basic network troubleshooting, preventive maintenance and end-user support for hotel and convention operations.</p><div class="d-flex flex-wrap gap-2"><span class="tech-tag">Windows</span><span class="tech-tag">Networking</span><span class="tech-tag">Maintenance</span><span class="tech-tag">User Support</span></div></div></div>
+          <div class="col-12 reveal">
+            <article class="surface-card experience-card">
+              <div class="experience-top">
+                <div>
+                  <h3 class="card-heading mb-1">PT Indocitarasa Prima Berjaya</h3>
+                  <p class="experience-role mb-0">IT Support Intern · Bandung</p>
+                </div>
+                <span class="period-badge">Jul 2026 – 11 Sep 2026</span>
+              </div>
+              <p class="body-text mt-3 mb-3">
+                Supported day-to-day IT operations through device troubleshooting, software support, hardware and software maintenance, and technical assistance for users.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-badge">IT Support</span>
+                <span class="tech-badge">Troubleshooting</span>
+                <span class="tech-badge">Windows</span>
+                <span class="tech-badge">Maintenance</span>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 reveal" data-reveal-delay="80">
+            <article class="surface-card experience-card">
+              <div class="experience-top">
+                <div>
+                  <h3 class="card-heading mb-1">HARRIS Hotel &amp; Conventions Festival Citylink Bandung</h3>
+                  <p class="experience-role mb-0">IT Support Intern · Bandung</p>
+                </div>
+                <span class="period-badge">August 2025 – December 2025</span>
+              </div>
+              <p class="body-text mt-3 mb-3">
+                Performed Windows installation and configuration, hardware, software, and basic network troubleshooting, preventive maintenance, and end-user support for hotel and convention operations.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-badge">Windows Setup</span>
+                <span class="tech-badge">Basic Networking</span>
+                <span class="tech-badge">Preventive Maintenance</span>
+                <span class="tech-badge">End-User Support</span>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
+
+    <!-- 5. FEATURED PROJECTS -->
     <section id="projects" class="section-band">
-      <div class="container px-3 px-lg-5">
-        <div class="section-eyebrow reveal"><span class="eyebrow-num">04</span> Projects</div><h2 class="section-title mb-5 reveal">Featured work</h2>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Featured Projects</span>
+          <h2 class="section-title">Selected work</h2>
+        </div>
         <div class="row gy-4">
-          <div class="col-12 col-md-6 reveal"><div class="project-card h-100"><div class="project-card-top"><span class="project-index">01</span><i class="bi bi-ticket-perforated project-icon" aria-hidden="true"></i></div><h3 class="project-title">SupportFlow</h3><p class="project-desc">A custom PHP MVC helpdesk system with authentication, role-based access control, ticket workflows, comments, attachments, settings and audit-ready activity tracking.</p><div class="d-flex flex-wrap gap-2 mb-4"><span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span><span class="tech-tag">PDO</span><span class="tech-tag">MVC</span><span class="tech-tag">RBAC</span></div><div class="mt-auto"><a href="https://github.com/InterSky-Codex/SupportFlow" target="_blank" rel="noopener" class="project-link"><i class="bi bi-github"></i> Code</a></div></div></div>
-          <div class="col-12 col-md-6 reveal" data-reveal-delay="80"><div class="project-card h-100"><div class="project-card-top"><span class="project-index">02</span><i class="bi bi-gift project-icon" aria-hidden="true"></i></div><h3 class="project-title">FreeGameHub</h3><p class="project-desc">A web platform for discovering free game promotions, using external game data and a dashboard-oriented frontend/backend architecture.</p><div class="d-flex flex-wrap gap-2 mb-4"><span class="tech-tag">Laravel</span><span class="tech-tag">Next.js</span><span class="tech-tag">JavaScript</span><span class="tech-tag">REST API</span></div><div class="mt-auto"><a href="https://github.com/InterSky-Codex/FreeGameHub" target="_blank" rel="noopener" class="project-link"><i class="bi bi-github"></i> Code</a></div></div></div>
-          <div class="col-12 col-md-6 reveal" data-reveal-delay="80"><div class="project-card h-100"><div class="project-card-top"><span class="project-index">03</span><i class="bi bi-cart3 project-icon" aria-hidden="true"></i></div><h3 class="project-title">Rinjani Mart</h3><p class="project-desc">A full-stack e-commerce application with a JavaScript frontend, Express REST backend, SQLite database and transactional checkout flow.</p><div class="d-flex flex-wrap gap-2 mb-4"><span class="tech-tag">Node.js</span><span class="tech-tag">Express</span><span class="tech-tag">SQLite</span><span class="tech-tag">JavaScript</span></div><div class="mt-auto"><a href="https://github.com/InterSky-Codex/Rinjani-Mart" target="_blank" rel="noopener" class="project-link"><i class="bi bi-github"></i> Code</a></div></div></div>
-          <div class="col-12 col-md-6 reveal" data-reveal-delay="160"><div class="project-card h-100"><div class="project-card-top"><span class="project-index">04</span><i class="bi bi-megaphone project-icon" aria-hidden="true"></i></div><h3 class="project-title">SuaraSiswa</h3><p class="project-desc">A school complaint application built with native PHP, MySQL and Bootstrap, including complaint handling, replies, dashboard statistics and file uploads.</p><div class="d-flex flex-wrap gap-2 mb-4"><span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span><span class="tech-tag">Bootstrap</span><span class="tech-tag">CRUD</span></div><div class="mt-auto"><a href="https://github.com/InterSky-Codex/pengaduanapp" target="_blank" rel="noopener" class="project-link"><i class="bi bi-github"></i> Code</a></div></div></div>
+          <div class="col-12 col-md-6 reveal">
+            <article class="project-card h-100">
+              <div class="project-card-top">
+                <span class="project-index">01</span>
+                <i class="bi bi-ticket-perforated project-icon" aria-hidden="true"></i>
+              </div>
+              <h3 class="project-title">SupportFlow</h3>
+              <p class="project-desc">
+                Helpdesk and ticket management application featuring authentication, role-based access control, ticket workflows, comments, attachments, and activity tracking.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mb-4">
+                <span class="tech-badge">Custom PHP MVC</span>
+                <span class="tech-badge">MySQL</span>
+                <span class="tech-badge">Bootstrap</span>
+              </div>
+              <div class="project-actions mt-auto">
+                <a href="https://github.com/InterSky-Codex/SupportFlow" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="bi bi-github" aria-hidden="true"></i> View Repository
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 reveal" data-reveal-delay="80">
+            <article class="project-card h-100">
+              <div class="project-card-top">
+                <span class="project-index">02</span>
+                <i class="bi bi-layout-text-window-reverse project-icon" aria-hidden="true"></i>
+              </div>
+              <h3 class="project-title">LifeDesk</h3>
+              <p class="project-desc">
+                Personal productivity workspace built to organize daily tasks, notes, and structured workflows in a lightweight database-backed web interface.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mb-4">
+                <span class="tech-badge">Native PHP</span>
+                <span class="tech-badge">MySQL</span>
+                <span class="tech-badge">JavaScript</span>
+              </div>
+              <div class="project-actions mt-auto">
+                <a href="https://github.com/InterSky-Codex/LifeDesk" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="bi bi-github" aria-hidden="true"></i> View Repository
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 reveal" data-reveal-delay="120">
+            <article class="project-card h-100">
+              <div class="project-card-top">
+                <span class="project-index">03</span>
+                <span class="status-pill">In Development</span>
+              </div>
+              <h3 class="project-title">DevSetup Doctor</h3>
+              <p class="project-desc">
+                Windows developer environment diagnostics desktop application designed to inspect local tools, runtime paths, and environment setup health.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mb-4">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">CustomTkinter</span>
+              </div>
+              <div class="project-actions mt-auto">
+                <a href="https://github.com/InterSky-Codex/devsetup-doctor" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="bi bi-github" aria-hidden="true"></i> View Repository
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 reveal" data-reveal-delay="160">
+            <article class="project-card h-100">
+              <div class="project-card-top">
+                <span class="project-index">04</span>
+                <i class="bi bi-megaphone project-icon" aria-hidden="true"></i>
+              </div>
+              <h3 class="project-title">SuaraSiswa</h3>
+              <p class="project-desc">
+                School complaint management application supporting complaint submission, status tracking, staff responses, dashboard summaries, and file attachments.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mb-4">
+                <span class="tech-badge">Native PHP</span>
+                <span class="tech-badge">MySQL</span>
+                <span class="tech-badge">Bootstrap</span>
+              </div>
+              <div class="project-actions mt-auto">
+                <a href="https://github.com/InterSky-Codex/pengaduanapp" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="bi bi-github" aria-hidden="true"></i> View Repository
+                </a>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
-    <section id="skills" class="section-band">
-      <div class="container px-3 px-lg-5">
-        <div class="section-eyebrow reveal"><span class="eyebrow-num">05</span> Skills</div><h2 class="section-title mb-5 reveal">What I work with</h2>
+
+    <!-- 6. EDUCATION & CERTIFICATIONS -->
+    <section id="education" class="section-band">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Education &amp; Certifications</span>
+          <h2 class="section-title">Academic &amp; competency record</h2>
+        </div>
         <div class="row gy-4">
-          <div class="col-md-6 col-lg-3 reveal"><div class="project-card h-100"><span class="info-label">Web Development</span><h3 class="project-title mt-3">01</h3><div class="d-flex flex-wrap gap-2"><span class="tech-tag">PHP</span><span class="tech-tag">Laravel</span><span class="tech-tag">JavaScript</span><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">Bootstrap</span></div></div></div>
-          <div class="col-md-6 col-lg-3 reveal" data-reveal-delay="60"><div class="project-card h-100"><span class="info-label">Backend &amp; Data</span><h3 class="project-title mt-3">02</h3><div class="d-flex flex-wrap gap-2"><span class="tech-tag">MySQL</span><span class="tech-tag">SQLite</span><span class="tech-tag">REST API</span><span class="tech-tag">PDO</span><span class="tech-tag">MVC</span><span class="tech-tag">RBAC</span></div></div></div>
-          <div class="col-md-6 col-lg-3 reveal" data-reveal-delay="120"><div class="project-card h-100"><span class="info-label">IT Support</span><h3 class="project-title mt-3">03</h3><div class="d-flex flex-wrap gap-2"><span class="tech-tag">Windows</span><span class="tech-tag">Hardware</span><span class="tech-tag">Troubleshooting</span><span class="tech-tag">Networking</span><span class="tech-tag">Maintenance</span><span class="tech-tag">User Support</span></div></div></div>
-          <div class="col-md-6 col-lg-3 reveal" data-reveal-delay="180"><div class="project-card h-100"><span class="info-label">Tools</span><h3 class="project-title mt-3">04</h3><div class="d-flex flex-wrap gap-2"><span class="tech-tag">Git</span><span class="tech-tag">GitHub</span><span class="tech-tag">VS Code</span><span class="tech-tag">Laragon</span><span class="tech-tag">Postman</span></div></div></div>
+          <div class="col-lg-6 reveal">
+            <article class="surface-card h-100">
+              <div class="d-flex justify-content-between align-items-start gap-3 flex-wrap mb-3">
+                <div>
+                  <span class="meta-label">Vocational High School</span>
+                  <h3 class="card-heading mb-0">SMK LPPM RI 1 Kota Bandung - Rekayasa Perangkat Lunak</h3>
+                </div>
+                <span class="period-badge">Graduated May 2026</span>
+              </div>
+              <p class="body-text mb-0">
+                Completed vocational software engineering studies covering web programming, relational databases, software design, and practical application development.
+              </p>
+            </article>
+          </div>
+          <div class="col-lg-6 reveal" data-reveal-delay="80">
+            <article class="surface-card h-100">
+              <div class="d-flex justify-content-between align-items-start gap-3 flex-wrap mb-3">
+                <div>
+                  <span class="meta-label">Competency Certification (UKK)</span>
+                  <h3 class="card-heading mb-0">SMKS LPPM-RI 1</h3>
+                </div>
+                <span class="status-pill status-pill-accent">Sangat Kompeten</span>
+              </div>
+              <dl class="cert-details mb-0">
+                <div class="cert-row">
+                  <dt>Project</dt>
+                  <dd>School Complaint Application</dd>
+                </div>
+                <div class="cert-row">
+                  <dt>Issued</dt>
+                  <dd>30 April 2026</dd>
+                </div>
+                <div class="cert-row">
+                  <dt>Valid Until</dt>
+                  <dd>30 April 2029</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
         </div>
       </div>
     </section>
+
+    <!-- 7. GITHUB REPOSITORIES -->
     <section id="repositories" class="section-band">
-      <div class="container px-3 px-lg-5">
-        <div class="section-eyebrow reveal"><span class="eyebrow-num">06</span> GitHub</div><div class="d-flex flex-wrap justify-content-between align-items-end mb-5 gap-3"><h2 class="section-title mb-0 reveal">Pulled live from GitHub</h2><p class="repo-sub reveal mb-0">Fetched in real time via the GitHub REST API.</p></div>
-        <div id="repo-status" class="repo-status" role="status" aria-live="polite"></div><div id="repo-grid" class="row gy-4"></div>
-        <div class="text-center mt-5"><a id="repo-profile-link" href="#" target="_blank" rel="noopener" class="btn btn-outline-ink rounded-0 px-4 py-2">View full GitHub profile <i class="bi bi-arrow-up-right ms-1"></i></a></div>
+      <div class="container">
+        <div class="section-header d-flex flex-wrap justify-content-between align-items-end gap-3 reveal">
+          <div>
+            <span class="section-eyebrow">06 / GitHub Repositories</span>
+            <h2 class="section-title mb-0">Public repositories</h2>
+          </div>
+          <p class="repo-sub mb-0">Fetched in real time via the GitHub REST API.</p>
+        </div>
+        <div id="repo-status" class="repo-status" role="status" aria-live="polite"></div>
+        <div id="repo-grid" class="row gy-4"></div>
+        <div class="text-center mt-5">
+          <a id="repo-profile-link" href="https://github.com/InterSky-Codex" target="_blank" rel="noopener noreferrer" class="btn btn-outline-custom px-4 py-2">
+            View full GitHub profile <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i>
+          </a>
+        </div>
       </div>
     </section>
   </main>
+
+  <!-- 8. CONTACT -->
   <footer id="contact" class="footer-section">
-    <div class="container px-3 px-lg-5">
-      <div class="section-eyebrow section-eyebrow-light reveal"><span class="eyebrow-num">07</span> Contact</div><h2 class="footer-title reveal mb-4">Let's build<br />something together.</h2>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">07 / Contact</span>
+        <h2 class="footer-title mb-3">Let's connect</h2>
+        <p class="body-text mb-4">
+          Open to IT Support, Technical Support, and Junior Web Developer roles. Feel free to reach out via email or connect on GitHub and LinkedIn.
+        </p>
+      </div>
       <a href="mailto:diarraalifa64@gmail.com" class="footer-email reveal d-inline-block mb-5">diarraalifa64@gmail.com</a>
-      <div class="row gy-4 align-items-end"><div class="col-lg-8"><div class="d-flex flex-wrap gap-3 reveal" id="social-links"><a href="https://github.com/InterSky-Codex" target="_blank" rel="noopener" class="social-link"><i class="bi bi-github"></i> GitHub</a><a href="https://www.linkedin.com/in/diarra-alifa-pratama-21979628b" target="_blank" rel="noopener" class="social-link"><i class="bi bi-linkedin"></i> LinkedIn</a><a href="https://www.instagram.com/inter_sky_1/" target="_blank" rel="noopener" class="social-link"><i class="bi bi-instagram"></i> Instagram</a><a href="mailto:diarraalifa64@gmail.com" class="social-link"><i class="bi bi-envelope"></i> Email</a></div></div><div class="col-lg-4 text-lg-end"><p class="footer-meta mb-0">Bandung, Indonesia</p><p class="footer-meta mb-0">© <span id="year"></span> Diarra Alifa Pratama</p></div></div>
+      <div class="row gy-4 align-items-end pt-3 border-top border-secondary-subtle">
+        <div class="col-lg-8">
+          <div class="d-flex flex-wrap gap-3 reveal" id="social-links">
+            <a href="mailto:diarraalifa64@gmail.com" class="social-link">
+              <i class="bi bi-envelope" aria-hidden="true"></i> Email
+            </a>
+            <a href="https://github.com/InterSky-Codex" target="_blank" rel="noopener noreferrer" class="social-link">
+              <i class="bi bi-github" aria-hidden="true"></i> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/diarra-alifa-pratama-21979628b" target="_blank" rel="noopener noreferrer" class="social-link">
+              <i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn
+            </a>
+            <a href="https://www.instagram.com/inter_sky_1/" target="_blank" rel="noopener noreferrer" class="social-link">
+              <i class="bi bi-instagram" aria-hidden="true"></i> Instagram
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <p class="footer-meta mb-1">Bandung, Indonesia</p>
+          <p class="footer-meta mb-0">&copy; <span id="year"></span> Diarra Alifa Pratama</p>
+        </div>
+      </div>
     </div>
   </footer>
-  <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="script.js"></script>
 </body>

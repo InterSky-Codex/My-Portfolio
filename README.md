@@ -1,144 +1,120 @@
 # My Portfolio — Diarra Alifa Pratama
 
-Personal portfolio website for **Diarra Alifa Pratama**, a Junior Web Developer and IT Support Specialist based in Bandung, Indonesia.
+Personal portfolio website for **Diarra Alifa Pratama**, an **IT Support & Junior Web Developer** based in Bandung, Indonesia.
 
-The portfolio highlights professional experience, selected projects, technical skills, and public GitHub repositories through a responsive single-page interface.
+The portfolio presents IT support internship experience, web development projects, technical capabilities, education and certification details, and live public GitHub repositories through a responsive Modern Dark single-page interface.
 
-**Live Portfolio:** https://intersky-codex.github.io/My-Portfolio/
+## Live Website
 
----
+- **Production URL:** https://intersky-codex.github.io/My-Portfolio/
+- **Repository:** https://github.com/InterSky-Codex/My-Portfolio
 
-## About
+## Portfolio Preview
 
-This portfolio is designed as a personal professional profile rather than a framework-based web application.
-
-The current version focuses on two complementary areas:
-- **Web Development** — PHP, Laravel, JavaScript, MySQL, REST API, MVC, and Bootstrap
-- **IT Support** — Windows, hardware/software troubleshooting, basic networking, maintenance, and end-user support
-
-The interface uses an urban-minimalist / wayfinding visual concept with numbered sections, route-line navigation, technical labels, and a signal-yellow accent.
-
-## Sections
+The portfolio uses a Modern Dark design system (`#101319` background, `#191F29` surfaces, `#3B82F6` primary, `#22D3EE` accent) with `Space Grotesk`, `Inter`, and `JetBrains Mono` typography across eight sections:
 
 | # | Section | Purpose |
 |---|---|---|
-| 01 | **Home** | Introduction, professional positioning, and current focus |
-| 02 | **About** | Background, technical interests, and core capabilities |
-| 03 | **Experience** | IT Support internship experience |
-| 04 | **Projects** | Selected applications and systems |
-| 05 | **Skills** | Development, backend, IT support, and development tools |
-| 06 | **GitHub** | Public repositories loaded dynamically from GitHub |
-| 07 | **Contact** | Professional contact and social links |
+| 01 | **Hero** | Name, IT Support & Junior Web Developer positioning, location, CTAs, and technical profile summary |
+| 02 | **About** | Concise introduction covering web development, database-driven apps, and IT support |
+| 03 | **Expertise** | Separated into IT Support, Web Development, and Tools |
+| 04 | **Experience** | IT Support internship history and responsibilities |
+| 05 | **Featured Projects** | Priority showcase of SupportFlow, LifeDesk, DevSetup Doctor, and SuaraSiswa |
+| 06 | **Education & Certifications** | SMK Rekayasa Perangkat Lunak and UKK SMKS LPPM-RI 1 certification |
+| 07 | **GitHub Repositories** | Public repositories loaded dynamically from the GitHub REST API |
+| 08 | **Contact** | Email and verified social profiles |
 
 ## Featured Projects
 
-### SupportFlow
-Custom PHP MVC helpdesk and ticketing system.
-
-**Stack:** PHP, MySQL, PDO, MVC, Bootstrap
-
-The project focuses on practical helpdesk workflows including authentication, role-based access control, ticket management, comments, attachments, notifications, settings, and knowledge-base functionality.
-
-Repository: https://github.com/InterSky-Codex/SupportFlow
-
-### FreeGameHub
-Web application for discovering and tracking free game promotions.
-
-**Stack:** Laravel, Next.js, JavaScript, REST API
-
-Repository: https://github.com/InterSky-Codex/FreeGameHub
-
-### Rinjani Mart
-Full-stack e-commerce application.
-
-**Stack:** Node.js, Express, SQLite, JavaScript
-
-Repository: https://github.com/InterSky-Codex/Rinjani-Mart
-
-### SuaraSiswa
-School complaint and feedback application.
-
-**Stack:** Native PHP, MySQL, Bootstrap
-
-Repository: https://github.com/InterSky-Codex/pengaduanapp
+1. **SupportFlow** — Helpdesk and ticket management application (`Custom PHP MVC`, `MySQL`, `Bootstrap`)  
+   Repository: https://github.com/InterSky-Codex/SupportFlow
+2. **LifeDesk** — Personal productivity workspace (`Native PHP`, `MySQL`, `JavaScript`)  
+   Repository: https://github.com/InterSky-Codex/LifeDesk
+3. **DevSetup Doctor** *(In Development)* — Windows developer environment diagnostics desktop application (`Python`, `CustomTkinter`)  
+   Repository: https://github.com/InterSky-Codex/devsetup-doctor
+4. **SuaraSiswa** — School complaint management application (`Native PHP`, `MySQL`, `Bootstrap`)  
+   Repository: https://github.com/InterSky-Codex/pengaduanapp
 
 ## Experience
 
-### PT Indocitarasa Prima Berjaya
-**IT Support Intern — Bandung**  
-NaN
-
-Supported day-to-day IT operations through device troubleshooting, software support, maintenance, and technical assistance for users.
-
-### HARRIS Hotel & Conventions Festival Citylink Bandung
-**IT Support Intern — Bandung**  
-NaN
-
-Responsibilities included Windows installation and configuration, hardware and software troubleshooting, basic network troubleshooting, preventive maintenance, and end-user support.
+- **PT Indocitarasa Prima Berjaya** — *IT Support Intern · Bandung* (`Jul 2026 – 11 Sep 2026`)  
+  Supported day-to-day IT operations through device troubleshooting, software support, hardware and software maintenance, and technical assistance for users.
+- **HARRIS Hotel & Conventions Festival Citylink Bandung** — *IT Support Intern · Bandung* (`August 2025 – December 2025`)  
+  Performed Windows installation and configuration, hardware, software, and basic network troubleshooting, preventive maintenance, and end-user support for hotel and convention operations.
 
 ## Features
 
-- Responsive single-page portfolio
-- Seven-section navigation system
-- Bootstrap 5.3 responsive layout
-- Custom CSS visual system
-- Desktop route-line navigation
-- Active section tracking
-- Route-line auto-hide behavior
-- Responsive mobile navigation
-- Smooth internal navigation
-- Scroll reveal animations
-- `prefers-reduced-motion` support
-- Back-to-top button
-- Custom SVG hero illustration
-- Dynamic GitHub repository integration
-- Repository loading skeletons
-- GitHub API error handling with retry support
-- Repository filtering and sorting
-- Repository language, star count, and update information
-- Safe validation of external GitHub repository URLs
+- Responsive single-page portfolio built with semantic HTML5, CSS3, and vanilla JavaScript
+- Modern Dark design system with accessible contrast and visible keyboard focus states
+- Conventional fixed top navigation bar with active-section tracking and mobile collapse menu
+- Skip-to-content link and `prefers-reduced-motion` support
+- Scroll-reveal animations and back-to-top button
+- Live GitHub REST API repository loader with loading skeletons, error handling, retry action, empty state, language indicators, and star counts
+- Safe external link handling (`rel="noopener noreferrer"` and GitHub URL validation)
 
-## Tech Stack
+## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| HTML5 | Semantic page structure and content |
-| CSS3 | Visual design, responsive styling, and animations |
-| JavaScript | UI interactions and GitHub API integration |
-| Bootstrap 5.3 | Responsive layout and utility components |
-| Bootstrap Icons | Interface icons |
-| GitHub REST API | Public repository data |
-| Google Fonts | Space Grotesk, Inter, and JetBrains Mono |
-| GitHub Pages | Static hosting |
+| HTML5 | Semantic page structure, SEO, and Open Graph metadata |
+| CSS3 | Modern Dark design system, layout, and responsive rules |
+| JavaScript (ES6+) | Navigation state, scroll reveal, and GitHub API integration |
+| Bootstrap 5.3 | Responsive grid and collapsible mobile navbar |
+| Bootstrap Icons | Technical and UI iconography |
+| Google Fonts | `Space Grotesk`, `Inter`, and `JetBrains Mono` |
+| GitHub REST API | Real-time public repository data |
+| GitHub Pages | Static site hosting |
 
 ## Project Structure
 
 ```text
 My-Portfolio/
 ├── index.html     # Main portfolio page and content
-├── style.css      # Custom design system and responsive styles
-├── script.js      # Interactions and GitHub API integration
+├── style.css      # Modern Dark design system and responsive styles
+├── script.js      # UI interactions and GitHub REST API integration
 └── README.md      # Project documentation
 ```
 
-## GitHub Integration
+## Local Development
 
-The GitHub section retrieves public repositories using the GitHub REST API.
+No build step or package installation is required.
 
-The account is configured in `script.js`:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/InterSky-Codex/My-Portfolio.git
+   cd My-Portfolio
+   ```
+2. Serve the directory with any static HTTP server (for example, Laragon, VS Code Live Server, or Python):
+   ```bash
+   python -m http.server 8080
+   ```
+3. Open `http://localhost:8080` in your browser.
 
-```javascript
-const GITHUB_USERNAME = "InterSky-Codex";
+## GitHub API Integration
+
+The **GitHub Repositories** section fetches public repositories from:
+
+```text
+https://api.github.com/users/InterSky-Codex/repos?sort=updated&direction=desc&per_page=100
 ```
 
-Repositories are fetched, filtered to exclude forks, sorted by latest push/update date, displayed with repository metadata, and linked directly to GitHub.
+- Configured via `GITHUB_USERNAME = "InterSky-Codex"` in `script.js`.
+- No personal access token or secret is used or required.
+- Forked repositories are filtered out, and results are sorted by most recent `pushed_at` timestamp.
+- Includes loading skeletons, an empty state when no public repositories exist, and an error banner with a **Retry** button on network or rate-limit errors.
 
-No GitHub personal access token is required because the portfolio only reads public repository information.
+## Screenshots
 
-If the GitHub API request fails, the interface displays an error state with a retry action.
+No static screenshot images are bundled in the repository at this time. To inspect the live interface, visit https://intersky-codex.github.io/My-Portfolio/ or run the site locally using the instructions above.
+
+## Deployment
+
+This project is deployed as a static site via **GitHub Pages** from the `main` branch root (`/`):
+
+1. Commit changes to the `main` branch and push to GitHub.
+2. In the GitHub repository, open **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/ (root)`, and save.
 
 ## License
 
-This repository is a personal portfolio.
-
-The source code may be studied and adapted for personal or educational purposes. If you reuse substantial parts of the project, replace the personal information, project content, branding, and assets with your own.
+This repository is a personal portfolio. You may study or adapt the structure for personal or educational use, provided you replace all personal information, project content, and links with your own.

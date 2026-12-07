@@ -27,13 +27,12 @@ const LANGUAGE_COLORS = {
   Vue: "#41b883",
   Jupyter: "#DA5B0B",
 };
-const DEFAULT_LANG_COLOR = "#8A8A85";
+const DEFAULT_LANG_COLOR = "#9CA3AF";
 
 document.addEventListener("DOMContentLoaded", () => {
   setYear();
   initNavbarScrollState();
   initSectionSpy();
-  initRouteLineAutoHide();
   initMobileNavCollapse();
   initScrollReveal();
   initBackToTop();
@@ -62,28 +61,27 @@ function initSectionSpy() {
   if (sections.length === 0) return;
 
   const navLinks = Array.from(document.querySelectorAll("#mainNavList [data-section]"));
-  const routeStops = Array.from(document.querySelectorAll(".route-stop[data-section]"));
 
   const setActive = (id) => {
     navLinks.forEach((link) => {
-      link.classList.toggle("active", link.dataset.section === id);
-    });
-
-    routeStops.forEach((stop) => {
-      const isActive = stop.dataset.section === id;
-      stop.classList.toggle("active", isActive);
-
-      if (isActive) stop.setAttribute("aria-current", "true");
-      else stop.removeAttribute("aria-current");
+      const isActive = link.dataset.section === id;
+      link.classList.toggle("active", isActive);
+      if (isActive) {
+        link.setAttribute("aria-current", "location");
+      } else {
+        link.removeAttribute("aria-current");
+      }
     });
   };
 
   const updateActiveSection = () => {
-    const marker = window.scrollY + window.innerHeight * 0.45;
+    const marker = window.scrollY + window.innerHeight * 0.35;
     let current = sections[0];
 
     sections.forEach((section) => {
-      if (section.offsetTop <= marker) current = section;
+      if (section.offsetTop <= marker) {
+        current = section;
+      }
     });
 
     setActive(current.id);
@@ -94,28 +92,6 @@ function initSectionSpy() {
   window.addEventListener("resize", updateActiveSection);
 }
 
-function initRouteLineAutoHide() {
-  const routeLine = document.querySelector(".route-line");
-  if (!routeLine) return;
-
-  let hideTimer = null;
-
-  const hideRouteLine = () => routeLine.classList.add("collapsed");
-
-  const resetRouteLine = () => {
-    routeLine.classList.remove("collapsed");
-    if (hideTimer) clearTimeout(hideTimer);
-    hideTimer = window.setTimeout(hideRouteLine, 5000);
-  };
-
-  resetRouteLine();
-  routeLine.addEventListener("mouseenter", resetRouteLine);
-  routeLine.addEventListener("mouseleave", () => {
-    if (hideTimer) clearTimeout(hideTimer);
-    hideTimer = window.setTimeout(hideRouteLine, 5000);
-  });
-}
-
 function initMobileNavCollapse() {
   const collapseEl = document.getElementById("navMenu");
   if (!collapseEl || typeof bootstrap === "undefined") return;
@@ -124,7 +100,9 @@ function initMobileNavCollapse() {
 
   collapseEl.querySelectorAll(".nav-link, .btn").forEach((link) => {
     link.addEventListener("click", () => {
-      if (collapseEl.classList.contains("show")) bsCollapse.hide();
+      if (collapseEl.classList.contains("show")) {
+        bsCollapse.hide();
+      }
     });
   });
 }
@@ -133,7 +111,7 @@ function initScrollReveal() {
   const items = document.querySelectorAll(".reveal");
   if (items.length === 0) return;
 
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) {
     items.forEach((item) => item.classList.add("is-visible"));
     return;
   }
@@ -148,7 +126,7 @@ function initScrollReveal() {
         obs.unobserve(entry.target);
       });
     },
-    { threshold: 0.15 }
+    { threshold: 0.12 }
   );
 
   items.forEach((item) => observer.observe(item));
@@ -166,7 +144,8 @@ function initBackToTop() {
   window.addEventListener("scroll", toggle, { passive: true });
 
   btn.addEventListener("click", () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
   });
 }
 
@@ -177,11 +156,11 @@ function initGithubRepos() {
   if (!grid || !status) return;
 
   if (profileLink) {
-    profileLink.href = `https://github.com/${GITHUB_USERNAME}`;
+    profileLink.href = `https://github.com/${encodeURIComponent(GITHUB_USERNAME)}`;
   }
 
-  renderSkeletons(grid, 6);
-  status.textContent = "Loading repositories…";
+  renderSkeletons(grid, MAX_REPOS_VISIBLE);
+  status.textContent = "Loading public repositories…";
   status.classList.remove("is-error");
 
   fetchRepos()
@@ -203,11 +182,11 @@ function initGithubRepos() {
       console.error("Failed to load GitHub repositories:", err);
       grid.innerHTML = "";
       status.classList.add("is-error");
-      status.innerHTML = `Couldn't load repositories right now (${escapeHtml(err.message)}). `;
+      status.textContent = `Couldn't load repositories right now (${err.message}).`;
 
       const retryBtn = document.createElement("button");
       retryBtn.type = "button";
-      retryBtn.className = "btn btn-outline-ink btn-sm rounded-0 ms-2";
+      retryBtn.className = "btn btn-outline-custom btn-sm px-3";
       retryBtn.textContent = "Retry";
       retryBtn.addEventListener("click", initGithubRepos);
       status.appendChild(retryBtn);
@@ -238,7 +217,7 @@ function renderSkeletons(grid, count) {
     const col = document.createElement("div");
     col.className = "col-md-6 col-lg-4";
     col.innerHTML = `
-      <div class="repo-skeleton">
+      <div class="repo-skeleton" aria-hidden="true">
         <div class="skeleton-line" style="width: 60%;"></div>
         <div class="skeleton-line" style="width: 90%;"></div>
         <div class="skeleton-line" style="width: 75%;"></div>
@@ -261,15 +240,19 @@ function renderRepoCards(grid, repos) {
     const moreWrap = document.createElement("div");
     moreWrap.className = "col-12 text-center mt-2";
     moreWrap.innerHTML = `
-      <button type="button" class="btn btn-outline-ink rounded-0 px-4 py-2" id="showMoreRepos">
+      <button type="button" class="btn btn-outline-custom px-4 py-2" id="showMoreRepos">
         Show ${remaining.length} more
       </button>
     `;
     grid.appendChild(moreWrap);
 
+    const status = document.getElementById("repo-status");
     document.getElementById("showMoreRepos").addEventListener("click", (e) => {
       remaining.forEach((repo) => grid.insertBefore(buildRepoCard(repo), moreWrap));
       moreWrap.remove();
+      if (status) {
+        status.textContent = `Showing all ${repos.length} public repositories.`;
+      }
       e.currentTarget.blur();
     });
   }
@@ -294,7 +277,7 @@ function buildRepoCard(repo) {
     : `https://github.com/${encodeURIComponent(GITHUB_USERNAME)}`;
 
   col.innerHTML = `
-    <a class="repo-card text-decoration-none" href="${repoUrl}" target="_blank" rel="noopener" aria-label="View ${escapeHtml(repo.name)} on GitHub">
+    <a class="repo-card text-decoration-none" href="${repoUrl}" target="_blank" rel="noopener noreferrer" aria-label="View ${escapeHtml(repo.name)} on GitHub">
       <div class="repo-card-header">
         <span class="repo-name">${escapeHtml(repo.name)}</span>
         <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
@@ -302,10 +285,10 @@ function buildRepoCard(repo) {
       <p class="repo-desc">${description}</p>
       <div class="repo-footer">
         <span class="repo-lang">
-          <span class="lang-dot" style="background:${langColor};"></span>${escapeHtml(language)}
+          <span class="lang-dot" style="background:${langColor};" aria-hidden="true"></span>${escapeHtml(language)}
         </span>
         <span class="repo-stats">
-          <span><i class="bi bi-star"></i> ${repo.stargazers_count ?? 0}</span>
+          <span><i class="bi bi-star" aria-hidden="true"></i> ${repo.stargazers_count ?? 0}</span>
           ${updated ? `<span>${updated}</span>` : ""}
         </span>
       </div>
