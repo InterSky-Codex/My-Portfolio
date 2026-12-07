@@ -6,6 +6,9 @@
 const GITHUB_USERNAME = "InterSky-Codex";
 const MAX_REPOS_VISIBLE = 6;
 
+// Keep infrastructure/profile repositories out of the public portfolio showcase.
+const EXCLUDED_REPOSITORIES = new Set(["My-Portfolio", "InterSky-Codex"]);
+
 const LANGUAGE_COLORS = {
   JavaScript: "#f1e05a",
   TypeScript: "#3178c6",
@@ -187,7 +190,7 @@ function initGithubRepos() {
   fetchRepos()
     .then((repos) => {
       const cleaned = repos
-        .filter((repo) => !repo.fork)
+        .filter((repo) => !repo.fork && !EXCLUDED_REPOSITORIES.has(repo.name))
         .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at));
 
       if (cleaned.length === 0) {
